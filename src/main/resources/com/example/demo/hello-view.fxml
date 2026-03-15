@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane hgap="10" vgap="10" alignment="CENTER"
+          fx:controller="com.example.demo.HousePriceController"
+          xmlns:fx="http://javafx.com/fxml">
+
+    <Label text="House Price Predictor" GridPane.columnIndex="0" GridPane.rowIndex="0" GridPane.columnSpan="2"/>
+
+    <Label text="Area:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+    <TextField fx:id="areaField" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+    <Label text="Bedrooms:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+    <TextField fx:id="bedroomsField" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+    <Label text="Bathrooms:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+    <TextField fx:id="bathroomsField" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+    <Label text="Stories:" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+    <TextField fx:id="storiesField" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+    <Button text="Predict Price"
+            fx:id="predictButton"
+            GridPane.columnIndex="0"
+            GridPane.rowIndex="5"
+            GridPane.columnSpan="2"
+            onAction="#predictPrice"/>
+
+    <Label text="Result:"
+           fx:id="resultLabel"
+           GridPane.columnIndex="0"
+           GridPane.rowIndex="6"
+           GridPane.columnSpan="2"/>
+
+</GridPane>
